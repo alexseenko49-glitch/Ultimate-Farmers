@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ultimatefarmers:onion"
+  ],
+  "result": {
+    "id": "ultimatefarmers:onion_seeds",
+    "count": 1
+  }
+}

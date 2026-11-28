@@ -29,7 +29,7 @@ public class CuttingBoardBlockEntityRenderer implements BlockEntityRenderer<Cutt
 
 	@Override
 	public void updateRenderState(CuttingBoardBlockEntity board, CuttingBoardRenderState state, float tickProgress, Vec3d cameraPos,
-		@Nullable ModelCommandRenderer.CrumblingOverlayCommand crumblingOverlay) {
+		ModelCommandRenderer.@Nullable CrumblingOverlayCommand crumblingOverlay) {
 		BlockEntityRenderer.super.updateRenderState(board, state, tickProgress, cameraPos, crumblingOverlay);
 		this.itemModelManager.clearAndUpdate(state.item, board.getStack(), ItemDisplayContext.FIXED, board.getWorld(), null,
 			(int) board.getPos().asLong());

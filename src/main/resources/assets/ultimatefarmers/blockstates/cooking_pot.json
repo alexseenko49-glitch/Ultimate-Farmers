@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "ultimatefarmers:block/cooking_pot"
+    },
+    "facing=east": {
+      "model": "ultimatefarmers:block/cooking_pot",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "ultimatefarmers:block/cooking_pot",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "ultimatefarmers:block/cooking_pot",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/crop",
+  "textures": {
+    "crop": "ultimatefarmers:block/cabbage_stage3"
+  }
+}

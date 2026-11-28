@@ -126,7 +126,7 @@ public class FarmingSkillsScreen extends Screen {
 		return switch (skill) {
 			case GREEN_THUMB -> String.valueOf(3 * level);
 			case HARVESTER -> (8 * level) + "%";
-			case CHEF -> (10 * level) + "% / " + (5 * level) + "%";
+			case CHEF -> "-" + (10 * level) + "% / " + (5 * level) + "%";
 		};
 	}
 

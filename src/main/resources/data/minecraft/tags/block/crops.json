@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ultimatefarmers:rice_crop",
+    "ultimatefarmers:cabbage_crop",
+    "ultimatefarmers:tomato_crop",
+    "ultimatefarmers:onion_crop",
+    "ultimatefarmers:corn_crop"
+  ]
+}

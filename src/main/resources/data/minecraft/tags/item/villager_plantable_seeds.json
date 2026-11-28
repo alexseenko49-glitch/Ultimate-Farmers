@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "ultimatefarmers:rice_seeds",
+    "ultimatefarmers:cabbage_seeds",
+    "ultimatefarmers:tomato_seeds",
+    "ultimatefarmers:onion_seeds",
+    "ultimatefarmers:corn_seeds"
+  ]
+}

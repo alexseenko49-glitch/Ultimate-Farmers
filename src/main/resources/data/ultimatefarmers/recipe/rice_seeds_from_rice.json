@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ultimatefarmers:rice"
+  ],
+  "result": {
+    "id": "ultimatefarmers:rice_seeds",
+    "count": 1
+  }
+}

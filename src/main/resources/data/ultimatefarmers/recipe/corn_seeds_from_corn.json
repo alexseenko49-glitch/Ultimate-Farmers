@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ultimatefarmers:corn"
+  ],
+  "result": {
+    "id": "ultimatefarmers:corn_seeds",
+    "count": 2
+  }
+}
