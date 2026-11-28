@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "ultimatefarmers",
+	"version": "${version}",
+	"name": "Ultimate Farmers",
+	"description": "New crops, berry bushes, a knife, a cutting board, a cooking pot with dishes and a farming skills menu.",
+	"authors": [
+		"Ultimate Farmers Team"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/ultimatefarmers/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.ultimatefarmers.UltimateFarmers"
+		],
+		"client": [
+			"com.ultimatefarmers.client.UltimateFarmersClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
